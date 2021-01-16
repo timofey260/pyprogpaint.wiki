@@ -1,5 +1,7 @@
 # mts
 
+print a message on screen
+
 `mts text x y r g b scale`
 
 text - text(str)
