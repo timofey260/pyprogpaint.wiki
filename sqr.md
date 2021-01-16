@@ -4,7 +4,7 @@ sqr r g b x y size linewidth
 
 r,g,b - colors [rgb](https://en.wikipedia.org/wiki/RGB_color_model)(int)
 
-x,y - circle position(int)
+x,y - square position(int)
 
 size - size of square
 
