@@ -1,5 +1,7 @@
 # poly
 
+draw a polygon
+
 `poly r g b stroke width`
 
 r,g,b - colors [rgb](https://en.wikipedia.org/wiki/RGB_color_model)(int)
