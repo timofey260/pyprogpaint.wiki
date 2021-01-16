@@ -2,7 +2,7 @@
 
 `mts text x y r g b scale`
 
-text - text
+text - text(str)
 
 x,y - text position(int)
 
