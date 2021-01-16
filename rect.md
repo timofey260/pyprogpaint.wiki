@@ -6,6 +6,6 @@ r,g,b - colors [rgb](https://en.wikipedia.org/wiki/RGB_color_model)(int)
 
 x,y - square position(int)
 
-width,heidth - size of square
+width,heidth - size of square(int)
 
 linewidth - line size(int)
