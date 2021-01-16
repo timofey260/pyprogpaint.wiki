@@ -1,6 +1,6 @@
 # cir
 
-cir r g b x y width radius c1=true c2=true c3=true c4=true
+`cir r g b x y width radius c1=true c2=true c3=true c4=true`
 
 r,g,b - colors [rgb](https://en.wikipedia.org/wiki/RGB_color_model)(int)
 
