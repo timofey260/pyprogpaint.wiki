@@ -4,6 +4,8 @@
 
 token arg1 arg2...
 
+[polygon(poly)](https://github.com/timofey260/pyprogpaint/wiki/fill)
+
 [fill(fill)](https://github.com/timofey260/pyprogpaint/wiki/fill)
 
 [message to screen(mts)](https://github.com/timofey260/pyprogpaint/wiki/mts)
