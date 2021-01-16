@@ -4,6 +4,12 @@
 
 token arg1 arg2...
 
+[stroke(stroke)](https://github.com/timofey260/pyprogpaint/wiki/stroke)
+
+[print(print)](https://github.com/timofey260/pyprogpaint/wiki/print)
+
+[wait(wait)](https://github.com/timofey260/pyprogpaint/wiki/wait)
+
 [polygon(poly)](https://github.com/timofey260/pyprogpaint/wiki/fill)
 
 [fill(fill)](https://github.com/timofey260/pyprogpaint/wiki/fill)
