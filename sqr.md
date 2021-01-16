@@ -1,6 +1,6 @@
 # sqr
 
-sqr r g b x y size linewidth
+`sqr r g b x y size linewidth`
 
 r,g,b - colors [rgb](https://en.wikipedia.org/wiki/RGB_color_model)(int)
 
