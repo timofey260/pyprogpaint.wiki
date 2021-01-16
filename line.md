@@ -1,6 +1,6 @@
 # line
 
-line r g b x y x1 y1 width
+`line r g b x y x1 y1 width`
 
 r,g,b - colors [rgb](https://en.wikipedia.org/wiki/RGB_color_model)(int)
 
